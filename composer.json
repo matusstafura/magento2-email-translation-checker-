@@ -1,0 +1,24 @@
+{
+    "name": "matusstafura/magento2-email-translation-checker",
+    "description": "Dev CLI tool to render Magento 2 transactional emails per store view, for spotting missing or untranslated content. Not intended for production use.",
+    "type": "magento2-module",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1",
+        "magento/framework": "*",
+        "magento/module-sales": "*",
+        "magento/module-customer": "*",
+        "magento/module-newsletter": "*",
+        "magento/module-email": "*",
+        "magento/module-theme": "*",
+        "magento/module-store": "*"
+    },
+    "autoload": {
+        "files": [
+            "registration.php"
+        ],
+        "psr-4": {
+            "MatusStafura\\EmailTranslationChecker\\": ""
+        }
+    }
+}
